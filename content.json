@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-11",
+  "updated": "2026-12-07",
   "banner": {
     "active": false,
     "text": "District 32 September competitions are on \u2014 follow the \u201cAll In\u201d for Life pot and the Team Alan v Team Conrey Steak or Burgers score in Competitions.",
@@ -262,6 +262,28 @@
     }
   ],
   "competitions": [
+    {
+      "id": "c-hustle32",
+      "active": true,
+      "district": "32",
+      "title": "Holiday Hustle \u2014 District 32 Auto 5.0 Quote Contest",
+      "start": "2026-12-05",
+      "ends": "2026-12-17",
+      "period": "Dec 5 \u2013 17, 2026",
+      "prize": "Top 3 agencies win lunch from the District Office",
+      "metricLabel": "auto quote credit (weekend quotes count double)",
+      "description": "Only Auto 5.0 quotes count, ranked by agency. Quotes dated Saturday or Sunday (Dec 5, 6, 12 and 13) count double. An agency needs at least 10 auto quotes to qualify. Ties are broken by bound policies. Counts come from the Farmers Auto line of the DM Performance Tracker, which reports quotes two days behind and can restate recent days; final standings are set once Dec 17 is reported.",
+      "double": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "min": 10,
+      "field": [],
+      "standings": [],
+      "final": false
+    },
     {
       "id": "c-summer32",
       "active": true,
@@ -792,7 +814,7 @@
       "file": "files/folio-close-calendar-2026.pdf"
     }
   ],
-  "rev": "r68f0901a3de0860772achub",
+  "rev": "r242374209f93e7c86e01hub",
   "analytics": {
     "cfBeacon": "e3264f2304344753835e90c771eb339a"
   },
