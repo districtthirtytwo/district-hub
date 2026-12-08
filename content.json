@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "banner": {
     "active": false,
     "text": "District 32 September competitions are on \u2014 follow the \u201cAll In\u201d for Life pot and the Team Alan v Team Conrey Steak or Burgers score in Competitions.",
@@ -7,6 +7,16 @@
     "until": "2026-09-30"
   },
   "news": [
+    {
+      "id": "n29",
+      "date": "2026-12-07",
+      "tag": "update",
+      "pinned": false,
+      "title": "YTD Life Results, Quote & Sales Tracker and Producer Report are posted",
+      "body": "The YTD Life Results as of December 6, the 2026 Quote & Sales Tracker through November 6 and the 2026 Producer Report as of 11/25 are in Reports. The district stands at 341 I&P and $329,180 in life premium. Walt Beayrd (Tindell) leads producer POY year-to-date at $322,810, and Marcus Hudson (Milne) leads the Q4 quarter at $65,771.",
+      "link": "#reports",
+      "expires": "2026-12-21"
+    },
     {
       "id": "n28",
       "date": "2026-11-11",
@@ -372,16 +382,16 @@
       "period": "Jan 1 \u2013 Dec 31, 2026",
       "ends": "2026-12-31",
       "prize": "4 nights all-inclusive, agent + guest",
-      "metricLabel": "YTD life as of Nov 8 \u00b7 qualifiers first, then premium",
-      "description": "Qualify with $45,000 life premium and 20 I&P. Agents who I&P $70,000 in life premium also bring an agency producer and their guest. Travel likely Jan/Feb 2027. Standings are year-to-date issued-and-paid premium and counts from the district's YTD Life Results as of November 8, listed with qualifiers first and then by premium. Steven Tindell and Jeffrey Pechacek have cleared both bars, and Tindell has passed the $70,000 producer-and-guest tier. Matt Hodges has the premium and is 3 I&P away. Chris Gutierrez and Darren Hayes have reached the 20-I&P Big Hitter bar. FNWL reports are the official source for tracking and disputes are settled at the District Manager's discretion. No cash in lieu, no refunds or credits if the trip is not taken, and the agent must be in good standing with Farmers at the time of travel.",
+      "metricLabel": "YTD life as of Dec 6 \u00b7 qualifiers first, then premium",
+      "description": "Qualify with $45,000 life premium and 20 I&P. Agents who I&P $70,000 in life premium also bring an agency producer and their guest. Travel likely Jan/Feb 2027. Standings are year-to-date issued-and-paid premium and counts from the district's YTD Life Results as of December 6, listed with qualifiers first and then by premium. Steven Tindell and Jeffrey Pechacek have cleared both bars, and Tindell has passed the $70,000 producer-and-guest tier. Matt Hodges has the premium and is 3 I&P away. Jason Kirk, Darren Hayes, Chris Gutierrez, Chip Pittman and Caleb Milne have reached the 20-I&P Big Hitter bar. FNWL reports are the official source for tracking and disputes are settled at the District Manager's discretion. No cash in lieu, no refunds or credits if the trip is not taken, and the agent must be in good standing with Farmers at the time of travel.",
       "standings": [
         {
           "name": "Steven Tindell",
-          "value": "$70,810 \u00b7 51 I&P \u2713"
+          "value": "$71,369 \u00b7 52 I&P \u2713"
         },
         {
           "name": "Jeffrey Pechacek",
-          "value": "$61,683 \u00b7 43 I&P \u2713"
+          "value": "$64,750 \u00b7 45 I&P \u2713"
         },
         {
           "name": "Matt Hodges",
@@ -389,7 +399,7 @@
         },
         {
           "name": "Jason Kirk",
-          "value": "$26,400 \u00b7 15 I&P"
+          "value": "$28,409 \u00b7 21 I&P"
         },
         {
           "name": "Darren Hayes",
@@ -400,14 +410,14 @@
       "field": [
         {
           "name": "Steven Tindell",
-          "prem": 70810,
-          "ip": 51,
+          "prem": 71369,
+          "ip": 52,
           "q": true
         },
         {
           "name": "Jeffrey Pechacek",
-          "prem": 61683,
-          "ip": 43,
+          "prem": 64750,
+          "ip": 45,
           "q": true
         },
         {
@@ -418,8 +428,8 @@
         },
         {
           "name": "Jason Kirk",
-          "prem": 26400,
-          "ip": 15,
+          "prem": 28409,
+          "ip": 21,
           "q": false
         },
         {
@@ -429,21 +439,27 @@
           "q": false
         },
         {
+          "name": "Leslie Walker",
+          "prem": 12685,
+          "ip": 13,
+          "q": false
+        },
+        {
+          "name": "Chris Gutierrez",
+          "prem": 11976,
+          "ip": 21,
+          "q": false
+        },
+        {
           "name": "Dennis Bruington",
           "prem": 11763,
           "ip": 11,
           "q": false
         },
         {
-          "name": "Chris Gutierrez",
-          "prem": 11678,
-          "ip": 20,
-          "q": false
-        },
-        {
-          "name": "Leslie Walker",
-          "prem": 9845,
-          "ip": 10,
+          "name": "Chip Pittman",
+          "prem": 9414,
+          "ip": 21,
           "q": false
         },
         {
@@ -453,15 +469,9 @@
           "q": false
         },
         {
-          "name": "Chip Pittman",
-          "prem": 8287,
-          "ip": 17,
-          "q": false
-        },
-        {
           "name": "David Dickerson",
-          "prem": 7373,
-          "ip": 16,
+          "prem": 7774,
+          "ip": 17,
           "q": false
         },
         {
@@ -477,6 +487,12 @@
           "q": false
         },
         {
+          "name": "Stephanie Burns",
+          "prem": 4450,
+          "ip": 10,
+          "q": false
+        },
+        {
           "name": "Derrick Bayer",
           "prem": 4426,
           "ip": 17,
@@ -484,14 +500,8 @@
         },
         {
           "name": "Bill Knight",
-          "prem": 3708,
-          "ip": 6,
-          "q": false
-        },
-        {
-          "name": "Stephanie Burns",
-          "prem": 3463,
-          "ip": 8,
+          "prem": 3450,
+          "ip": 5,
           "q": false
         },
         {
@@ -561,7 +571,7 @@
           "q": false
         }
       ],
-      "fieldAsOf": "2026-11-08"
+      "fieldAsOf": "2026-12-06"
     },
     {
       "id": "c-producercup",
@@ -631,13 +641,39 @@
   ],
   "reports": [
     {
-      "id": "r-life-1108",
+      "id": "r-life-1206",
       "title": "YTD Life Results",
-      "date": "2026-11-08",
+      "date": "2026-12-06",
       "category": "Life",
-      "file": "files/ytd-life-results-2026-11-08.pdf",
-      "note": "Jamaica tracking \u2014 20 I&P and $45,000 APE. District at 322 I&P / $318,150",
-      "table": "files/ytd-life-results-2026-11-08.json"
+      "file": "files/ytd-life-results-2026-12-06.pdf",
+      "note": "Jamaica tracking \u2014 20 I&P and $45,000 APE. District at 341 I&P / $329,180",
+      "table": "files/ytd-life-results-2026-12-06.json"
+    },
+    {
+      "id": "r-life-1129",
+      "title": "YTD Life Results",
+      "date": "2026-11-29",
+      "category": "Life",
+      "file": "files/ytd-life-results-2026-11-29.pdf",
+      "note": "Jamaica tracking \u2014 20 I&P and $45,000 APE. District at 338 I&P / $328,881",
+      "table": "files/ytd-life-results-2026-11-29.json"
+    },
+    {
+      "id": "r-prod-1125",
+      "title": "2026 Producer Report",
+      "date": "2026-11-25",
+      "category": "Production",
+      "file": "files/producer-report-2026-11-25.pdf",
+      "note": "As of 11/25/26 \u2014 PL NB premium by producer: Nov, Dec and Jan folios, Q1\u2013Q4 and POY year-to-date",
+      "table": "files/producer-report-2026-11-25.json"
+    },
+    {
+      "id": "r-qst-1106",
+      "title": "2026 Quote & Sales Tracker",
+      "date": "2026-11-06",
+      "category": "Trackers",
+      "file": "files/quote-sales-tracker-2026-11-06.pdf",
+      "note": "Thru Nov 6 \u2014 quotes per day, YTD quotes, NBNH and business mix by agent"
     },
     {
       "id": "r-life-1025",
@@ -654,15 +690,6 @@
       "category": "Trackers",
       "file": "files/quote-sales-tracker-2026-10-30.pdf",
       "note": "Thru Oct 30 \u2014 quotes per day, YTD quotes, NBNH and business mix by agent"
-    },
-    {
-      "id": "r-prod-1106",
-      "title": "2026 Producer Report",
-      "date": "2026-11-06",
-      "category": "Production",
-      "file": "files/producer-report-2026-11-06.pdf",
-      "note": "As of 11/6/26 \u2014 PL NB premium by producer: Nov, Dec and Jan folios, Q1\u2013Q4 and POY year-to-date",
-      "table": "files/producer-report-2026-11-06.json"
     },
     {
       "id": "r-prod-1031",
@@ -814,7 +841,7 @@
       "file": "files/folio-close-calendar-2026.pdf"
     }
   ],
-  "rev": "r242374209f93e7c86e01hub",
+  "rev": "r315ee4a0f08a65e315c9hub",
   "analytics": {
     "cfBeacon": "e3264f2304344753835e90c771eb339a"
   },
