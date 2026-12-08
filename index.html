@@ -723,6 +723,39 @@
     .jm-top .searchbox{width:100%;margin-left:0;}
     .jm-bar{min-width:54px;}
   }
+  /* block 55: themed bands for Holiday Hustle and Jamaica */
+  .cb-hero.hh-hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#00276E 0%,#003087 100%);border-bottom:0;padding:18px 20px;min-height:96px;}
+  .hh-hero .hh-snow{position:absolute;inset:0;pointer-events:none;opacity:.22;}
+  .hh-hero .cb-t,.hh-hero .cb-art,.hh-hero .cb-days{position:relative;}
+  .cb-hero.hh-hero h3,.cb-hero.jm-hero h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:27px;letter-spacing:-.01em;}
+  .cb-hero.hh-hero h3{color:#fff !important;}
+  .hh-hero .hh-kick,.jm-hero .jm-kick{display:block;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:3px;}
+  .hh-hero .hh-kick{color:#B4C4EA;}
+  .cb-hero.hh-hero .cb-sub{color:#DAE7FF;}
+  .hh-hero .cb-days,.jm-hero .cb-days{background:#fff;color:#00276E;}
+  .hh-hero .cb-art svg{height:74px;}
+  .hh-cal{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:3px;margin:0 0 12px;}
+  .hh-cal .d{background:#DAE7FF;color:#00276E;border-radius:4px;text-align:center;padding:5px 0 4px;line-height:1.05;border:2px solid transparent;}
+  .hh-cal .d.w{background:#E01933;color:#fff;}
+  .hh-cal .d.past{opacity:.55;}
+  .hh-cal .d.today{border-color:#00276E;opacity:1;}
+  .hh-cal .d.w.today{border-color:#B30032;}
+  .hh-cal .dw{display:block;font-size:9px;font-weight:700;letter-spacing:.04em;}
+  .hh-cal .dn{display:block;font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:19px;margin:1px 0;}
+  .hh-cal .dx{display:block;font-size:9px;font-weight:700;min-height:10px;}
+  .hh-tag{margin:12px 0 0;padding:10px 14px;border-radius:10px;background:#00276E;color:#fff;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;font-size:16px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;}
+  .hh-tag span{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-style:normal;font-size:11px;letter-spacing:.1em;color:#B4C4EA;}
+  .cb-hero.jm-hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#DAE7FF 0%,#B4C4EA 100%);border-bottom:0;padding:18px 20px 26px;min-height:104px;}
+  .jm-hero .jm-scene{position:absolute;inset:0;pointer-events:none;}
+  .jm-hero .cb-t,.jm-hero .cb-art,.jm-hero .cb-days{position:relative;}
+  .cb-hero.jm-hero h3{color:#00276E !important;}
+  .jm-hero .jm-kick{color:#003087;}
+  .cb-hero.jm-hero .cb-sub{color:#00276E;}
+  @media (max-width:560px){
+    .cb-hero.hh-hero h3,.cb-hero.jm-hero h3{font-size:23px;}
+    .hh-hero .cb-art svg{height:58px;}
+    .hh-cal{gap:2px;} .hh-cal .dn{font-size:15px;} .hh-cal .dw,.hh-cal .dx{font-size:8px;letter-spacing:0;}
+  }
   /* block 54: Holiday Hustle */
   .hh-table td{padding:9px 8px;}
   .hh-table td.who b{font-size:14.5px;}
@@ -3325,7 +3358,7 @@ function cbJamaica(){
       + '<td class="st">'+status(r)+'</td></tr>'; }).join('');
   const more=F.length>JM.top ? '<p class="jm-more"><button type="button" class="linkbtn" id="jmMore">'+(JM.showAll?'Show the top '+JM.top:'Show all '+F.length+' agents')+'</button></p>' : '';
   return '<section class="cb-board" id="jmBoard" aria-labelledby="cbJamH">'
-    + '<div class="cb-hero"><div class="cb-t"><h3 id="cbJamH">Jamaica</h3><span class="cb-sub">District 32 \u00b7 2026 Annual Life Promo \u00b7 '+esc(c.period||cbRange(st,en))+'</span></div>'+cbDays(st,en)+'</div>'
+    + '<div class="cb-hero jm-hero">'+JM_SCENE+'<div class="cb-t"><span class="jm-kick">2026 Annual Life Promo \u00b7 Trip to Jamaica</span><h3 id="cbJamH">Jamaica</h3><span class="cb-sub">District 32 \u00b7 '+esc(c.period||cbRange(st,en))+'</span></div>'+cbDays(st,en)+'</div>'   // block 55
     + '<div class="cb-bd">'
     + '<p class="cb-rules">Qualify with <b>'+cbMoney(B.prem)+' in life premium</b> and <b>'+B.ip+' I&amp;P</b>. At <b>'+cbMoney(B.tier)+'</b> you also bring an agency producer and their guest.'+(c.prize?' <b>'+esc(c.prize)+'.</b>':'')+'</p>'
     + '<div class="cb-tiles">'+tile('Qualified',qual,'cleared both bars')+tile('One bar cleared',one,'premium or I&amp;P reached')+tile('District year to date',cbMoney(tp),ti.toLocaleString('en-US')+' I&amp;P')+'</div>'
@@ -3349,6 +3382,34 @@ function jmDraw(){
     const m=$('jmMore'); if(m) m.parentNode.hidden=!!q;
   };
 }
+/* block 55: decoration for the Holiday Hustle and Jamaica bands (aria-hidden; no data) */
+const HH_SNOW = '<svg class="hh-snow" viewBox="0 0 600 110" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><g id="hhF" stroke="#fff" stroke-width="1.6" stroke-linecap="round"><path d="M0-8V8M-7-4L7 4M-7 4L7-4"/><path d="M-2-6L0-4L2-6M-2 6L0 4L2 6" fill="none"/></g></defs>'
+  + [[40,22,1],[120,78,.7],[210,30,.9],[300,88,.6],[360,18,.8],[455,62,1.1],[520,20,.7],[575,90,.9],[90,50,.5],[260,58,.6],[410,96,.5]].map(a=>'<use href="#hhF" transform="translate('+a[0]+' '+a[1]+') scale('+a[2]+')"/>').join('')
+  + '</svg>';
+const HH_ORNAMENT = '<svg viewBox="0 0 84 96" aria-hidden="true"><line x1="42" y1="0" x2="42" y2="12" stroke="#B4C4EA" stroke-width="2"/>'
+  + '<rect x="33" y="10" width="18" height="9" rx="2" fill="#B4C4EA"/><circle cx="42" cy="57" r="38" fill="#E01933"/>'
+  + '<path d="M14 44a38 38 0 0 1 56 0" fill="none" stroke="#B30032" stroke-width="3" opacity=".6"/>'
+  + '<text x="42" y="46" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" font-weight="700" letter-spacing="1.5" fill="#fff">AUTO</text>'
+  + '<text x="42" y="74" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="700" fill="#fff">5.0</text></svg>';
+function hhCal(st, en, dbl){
+  const s=cbMidnight(st), e=cbMidnight(en), D=new Set(dbl), t=new Date(); t.setHours(0,0,0,0);
+  if(isNaN(s)||isNaN(e)) return '';
+  const W=['SUN','MON','TUE','WED','THU','FRI','SAT']; let h='';
+  for(let d=new Date(s); d<=e; d.setDate(d.getDate()+1)){
+    const k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+    const w=D.has(k), cls='d'+(w?' w':'')+(d<t?' past':'')+(+d===+t?' today':'');
+    h+='<div class="'+cls+'"><span class="dw">'+W[d.getDay()]+'</span><span class="dn">'+d.getDate()+'</span><span class="dx">'+(w?'2X':'')+'</span></div>';
+  }
+  return '<div class="hh-cal" aria-label="Contest days; Saturdays and Sundays count double">'+h+'</div>';
+}
+const JM_SCENE = '<svg class="jm-scene" viewBox="0 0 600 120" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">'
+  + '<circle cx="470" cy="44" r="26" style="fill:var(--gold)" opacity=".85"/><circle cx="470" cy="44" r="36" style="fill:var(--gold)" opacity=".18"/>'
+  + '<path d="M0 98 Q50 88 100 98 T200 98 T300 98 T400 98 T500 98 T600 98 V120 H0Z" fill="#003087" opacity=".55"/>'
+  + '<path d="M0 106 Q50 97 100 106 T200 106 T300 106 T400 106 T500 106 T600 106 V120 H0Z" fill="#00276E"/>'
+  + '<g fill="#00276E"><path d="M548 106 C546 80 550 58 560 38 L563 40 C554 60 551 82 554 106Z"/>'
+  + '<path d="M561 38 C548 28 530 28 518 36 C532 32 546 34 558 42Z"/><path d="M561 38 C556 22 544 14 530 14 C544 20 552 28 557 40Z"/>'
+  + '<path d="M562 38 C572 24 588 20 600 24 C588 26 576 32 566 42Z"/><path d="M562 38 C578 34 592 40 598 52 C588 44 576 42 564 42Z"/>'
+  + '<path d="M561 39 C556 50 546 58 534 60 C544 54 552 46 557 38Z"/></g></svg>';
 /* block 54: Holiday Hustle (District 32 Auto 5.0 quote contest). Data on the c-hustle32 card; ranked here. */
 function hhCard(){
   const c=((data()||{}).competitions||[]).find(x=>x && x.id==='c-hustle32');
@@ -3378,7 +3439,9 @@ function cbHustle(c){
   const {Q, R, min, F}=hhRank(c);
   const n=v=>Number(v).toLocaleString('en-US');
   const tile=(l,v,d)=>'<div class="cb-tile"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="d">'+d+'</div></div>';
-  const head='<div class="cb-hero"><div class="cb-t"><h3 id="cbHhH">Holiday Hustle</h3><span class="cb-sub">District 32 \u00b7 Auto 5.0 quote contest \u00b7 '+esc(c.period||cbRange(st,en))+'</span></div>'+cbDays(st,en)+'</div>';
+  const head='<div class="cb-hero hh-hero">'+HH_SNOW+'<div class="cb-t"><span class="hh-kick">Auto 5.0 launch \u00b7 Quote contest</span><h3 id="cbHhH">Holiday Hustle</h3><span class="cb-sub">District 32 \u00b7 '+esc(c.period||cbRange(st,en))+' \u00b7 weekends count double</span></div>'
+    + '<div class="cb-art">'+HH_ORNAMENT+'</div>'+cbDays(st,en)+'</div>';   // block 55
+  const cal=hhCal(st,en,c.double||[]);
   const rules='<p class="cb-rules">Only <b>Auto 5.0 quotes</b> count, ranked by agency. <b>Saturday and Sunday quotes count double</b> (Dec 5, 6, 12 and 13). <b>'+min+' auto quotes</b> to qualify. <b>The top 3 agencies win lunch</b> from the District Office. Ties go to the agency with more bound policies.</p>';
   let body;
   if(!F.length || !c.fieldAsOf){
@@ -3404,7 +3467,8 @@ function cbHustle(c){
       + Q.map(row).join('')+R.map(row).join('')+'</tbody></table></div>'
       + '<div class="cb-foot">Auto quotes and bound policies from the Farmers Auto line of the DM Performance Tracker \u00b7 quotes through '+fmtDate(c.fieldAsOf)+(c.boundAsOf?' \u00b7 bound policies through '+fmtDate(c.boundAsOf):'')+'. Agencies with no auto quotes yet are not listed.</div>';
   }
-  return '<section class="cb-board" id="hhBoard" aria-labelledby="cbHhH">'+head+'<div class="cb-bd">'+rules+body
+  return '<section class="cb-board" id="hhBoard" aria-labelledby="cbHhH">'+head+'<div class="cb-bd">'+cal+rules+body
+    + '<div class="hh-tag">Quote now. Sell into the new year.<span>DEC 5\u201317, 2026</span></div>'
     + (c.description?'<details class="jm-fine"><summary>Rules and fine print</summary><p>'+esc(c.description)+'</p></details>':'')
     + '</div></section>';
 }
