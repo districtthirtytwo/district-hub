@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "banner": {
     "active": false,
     "text": "District 32 September competitions are on \u2014 follow the \u201cAll In\u201d for Life pot and the Team Alan v Team Conrey Steak or Burgers score in Competitions.",
@@ -7,6 +7,16 @@
     "until": "2026-09-30"
   },
   "news": [
+    {
+      "id": "n30",
+      "date": "2026-12-09",
+      "tag": "update",
+      "pinned": false,
+      "title": "November newsletter, October District Matrix, Quote & Sales Tracker and Producer Report are posted",
+      "body": "The November newsletter, the District Matrix for October production, the 2026 Quote & Sales Tracker through November 27 and the 2026 Producer Report as of 12/4 are in Reports and Newsletters. In October production the district wrote $891,465 in folio premium, 461 new auto and 35 life I&P; Steven Tindell leads the Matrix, with Darren Hayes second. Walt Beayrd (Tindell) leads producer POY year-to-date at $335,261. The District 32 Summer Surprise board now shows every week as announced through week 13, the final week.",
+      "link": "#reports",
+      "expires": "2026-12-22"
+    },
     {
       "id": "n29",
       "date": "2026-12-07",
@@ -303,7 +313,7 @@
       "ends": "2026-11-27",
       "prize": "Venmo cash to the week's top 5 \u2014 $100 / $60 / $40 / $25 / $25",
       "metricLabel": "Weekly top 5 \u00b7 quotes or NB",
-      "description": "The Summer Surprise runs in District 32 too, on the same calendar as District 49: weeks 3 through 13, September 12 through November 27 (Saturday-to-Friday reporting weeks \u2014 weeks 1 and 2 ran July 4\u201317 before the pause). Each week the district office announces the top 5 producers for the week by quotes or by NB policies. Eight of the promo's thirteen weeks pay immediate Venmo cash \u2014 $100, $60, $40, $25 and $25 for first through fifth \u2014 and the rest are \u201catta boy\u201d weeks. Nobody knows which weeks pay or whether the week is scored on quotes or NB until it is announced, by the Wednesday after the week closes, so hustle every week. Policies must be written in the producer code and during the promo period; results come from the PL NBA Producer Report; Foremost PAR commissions credit as received; only P&C licensed and appointed staff are eligible; disputes are settled by the District Manager. Live weekly top-5 lists by quotes and by NB are on the District 32 board above.",
+      "description": "The District 32 Summer Surprise ran weeks 3 through 13, September 12 through November 27, in Saturday-to-Friday weeks (weeks 1 and 2 ran July 4\u201317 before the pause). Each week the district office announced the top 5 producers by quotes or by NB policies, with Venmo cash of $100, $60, $40, $25 and $25 on the weeks that paid and recognition on the rest. Results came from the PL NBA Producer Report. Every week is marked on the District 32 board as announced.",
       "standings": []
     },
     {
@@ -609,6 +619,12 @@
   ],
   "newsletters": [
     {
+      "id": "nl6",
+      "title": "November Newsletter \u2014 October Commission",
+      "date": "2026-11-17",
+      "file": "files/2026-11-newsletter.pdf"
+    },
+    {
       "id": "nl5",
       "title": "October Newsletter \u2014 September Commission",
       "date": "2026-10-19",
@@ -641,6 +657,23 @@
   ],
   "reports": [
     {
+      "id": "r-prod-1204",
+      "title": "2026 Producer Report",
+      "date": "2026-12-04",
+      "category": "Production",
+      "file": "files/producer-report-2026-12-04.pdf",
+      "note": "As of 12/4/26 \u2014 PL NB premium by producer: Nov, Dec and Jan folios, Q1\u2013Q4 and POY year-to-date",
+      "table": "files/producer-report-2026-12-04.json"
+    },
+    {
+      "id": "r-qst-1127",
+      "title": "2026 Quote & Sales Tracker",
+      "date": "2026-11-27",
+      "category": "Trackers",
+      "file": "files/quote-sales-tracker-2026-11-27.pdf",
+      "note": "Thru Nov 27 \u2014 quotes per day, YTD quotes, NBNH and business mix by agent"
+    },
+    {
       "id": "r-life-1206",
       "title": "YTD Life Results",
       "date": "2026-12-06",
@@ -668,14 +701,6 @@
       "table": "files/producer-report-2026-11-25.json"
     },
     {
-      "id": "r-qst-1106",
-      "title": "2026 Quote & Sales Tracker",
-      "date": "2026-11-06",
-      "category": "Trackers",
-      "file": "files/quote-sales-tracker-2026-11-06.pdf",
-      "note": "Thru Nov 6 \u2014 quotes per day, YTD quotes, NBNH and business mix by agent"
-    },
-    {
       "id": "r-life-1025",
       "title": "YTD Life Results",
       "date": "2026-10-25",
@@ -698,6 +723,15 @@
       "category": "Production",
       "file": "files/producer-report-2026-10-31.pdf",
       "note": "As of 10/31/26 \u2014 PL NB premium by producer: Nov, Dec and Jan folios, Q1\u2013Q4 and POY year-to-date"
+    },
+    {
+      "id": "r-matrix-oct26",
+      "title": "District Matrix \u2014 October Production / October Prime",
+      "date": "2026-11-17",
+      "category": "Production",
+      "file": "files/district-matrix-october-2026.json",
+      "type": "table",
+      "note": "October Prime Score; all other lines as of November folio"
     },
     {
       "id": "r-matrix-sep26",
@@ -841,7 +875,7 @@
       "file": "files/folio-close-calendar-2026.pdf"
     }
   ],
-  "rev": "r315ee4a0f08a65e315c9hub",
+  "rev": "rc1e2cebaaa8e13b1b618hub",
   "analytics": {
     "cfBeacon": "e3264f2304344753835e90c771eb339a"
   },
@@ -1252,6 +1286,22 @@
         {
           "week": 9,
           "paid": "none"
+        },
+        {
+          "week": 10,
+          "paid": "q"
+        },
+        {
+          "week": 11,
+          "paid": "none"
+        },
+        {
+          "week": 12,
+          "paid": "n"
+        },
+        {
+          "week": 13,
+          "paid": "q"
         }
       ]
     }
