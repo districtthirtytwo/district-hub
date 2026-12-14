@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-14",
   "banner": {
     "active": false,
     "text": "District 32 September competitions are on \u2014 follow the \u201cAll In\u201d for Life pot and the Team Alan v Team Conrey Steak or Burgers score in Competitions.",
@@ -7,6 +7,16 @@
     "until": "2026-09-30"
   },
   "news": [
+    {
+      "id": "n31",
+      "date": "2026-12-14",
+      "tag": "update",
+      "pinned": false,
+      "title": "YTD Life Results and Quote & Sales Tracker are posted",
+      "body": "The YTD Life Results as of December 13 and the 2026 Quote & Sales Tracker through December 4 are in Reports. The district stands at 349 I&P and $339,315 in life premium.",
+      "link": "#reports",
+      "expires": "2026-12-28"
+    },
     {
       "id": "n30",
       "date": "2026-12-09",
@@ -392,16 +402,16 @@
       "period": "Jan 1 \u2013 Dec 31, 2026",
       "ends": "2026-12-31",
       "prize": "4 nights all-inclusive, agent + guest",
-      "metricLabel": "YTD life as of Dec 6 \u00b7 qualifiers first, then premium",
-      "description": "Qualify with $45,000 life premium and 20 I&P. Agents who I&P $70,000 in life premium also bring an agency producer and their guest. Travel likely Jan/Feb 2027. Standings are year-to-date issued-and-paid premium and counts from the district's YTD Life Results as of December 6, listed with qualifiers first and then by premium. Steven Tindell and Jeffrey Pechacek have cleared both bars, and Tindell has passed the $70,000 producer-and-guest tier. Matt Hodges has the premium and is 3 I&P away. Jason Kirk, Darren Hayes, Chris Gutierrez, Chip Pittman and Caleb Milne have reached the 20-I&P Big Hitter bar. FNWL reports are the official source for tracking and disputes are settled at the District Manager's discretion. No cash in lieu, no refunds or credits if the trip is not taken, and the agent must be in good standing with Farmers at the time of travel.",
+      "metricLabel": "YTD life as of Dec 13 \u00b7 qualifiers first, then premium",
+      "description": "Qualify with $45,000 life premium and 20 I&P. Agents who I&P $70,000 in life premium also bring an agency producer and their guest. Travel likely Jan/Feb 2027. Standings are year-to-date issued-and-paid premium and counts from the district's YTD Life Results as of December 13, listed with qualifiers first and then by premium. Jeffrey Pechacek and Steven Tindell have cleared both bars, and Pechacek and Tindell have passed the $70,000 producer-and-guest tier. Matt Hodges has the premium and is 3 I&P away. Jason Kirk, Darren Hayes, Chris Gutierrez, Chip Pittman and Caleb Milne have reached the 20-I&P Big Hitter bar. FNWL reports are the official source for tracking and disputes are settled at the District Manager's discretion. No cash in lieu, no refunds or credits if the trip is not taken, and the agent must be in good standing with Farmers at the time of travel.",
       "standings": [
         {
-          "name": "Steven Tindell",
-          "value": "$71,369 \u00b7 52 I&P \u2713"
+          "name": "Jeffrey Pechacek",
+          "value": "$72,380 \u00b7 48 I&P \u2713"
         },
         {
-          "name": "Jeffrey Pechacek",
-          "value": "$64,750 \u00b7 45 I&P \u2713"
+          "name": "Steven Tindell",
+          "value": "$71,368 \u00b7 52 I&P \u2713"
         },
         {
           "name": "Matt Hodges",
@@ -409,25 +419,25 @@
         },
         {
           "name": "Jason Kirk",
-          "value": "$28,409 \u00b7 21 I&P"
+          "value": "$29,671 \u00b7 22 I&P"
         },
         {
           "name": "Darren Hayes",
-          "value": "$13,089 \u00b7 22 I&P"
+          "value": "$13,692 \u00b7 24 I&P"
         }
       ],
       "district": "32",
       "field": [
         {
-          "name": "Steven Tindell",
-          "prem": 71369,
-          "ip": 52,
+          "name": "Jeffrey Pechacek",
+          "prem": 72380,
+          "ip": 48,
           "q": true
         },
         {
-          "name": "Jeffrey Pechacek",
-          "prem": 64750,
-          "ip": 45,
+          "name": "Steven Tindell",
+          "prem": 71368,
+          "ip": 52,
           "q": true
         },
         {
@@ -438,14 +448,14 @@
         },
         {
           "name": "Jason Kirk",
-          "prem": 28409,
-          "ip": 21,
+          "prem": 29671,
+          "ip": 22,
           "q": false
         },
         {
           "name": "Darren Hayes",
-          "prem": 13089,
-          "ip": 22,
+          "prem": 13692,
+          "ip": 24,
           "q": false
         },
         {
@@ -462,8 +472,8 @@
         },
         {
           "name": "Dennis Bruington",
-          "prem": 11763,
-          "ip": 11,
+          "prem": 11006,
+          "ip": 10,
           "q": false
         },
         {
@@ -474,8 +484,8 @@
         },
         {
           "name": "Jimmy Ward",
-          "prem": 8890,
-          "ip": 12,
+          "prem": 9199,
+          "ip": 13,
           "q": false
         },
         {
@@ -540,8 +550,8 @@
         },
         {
           "name": "Aaron Vicknair",
-          "prem": 1252,
-          "ip": 6,
+          "prem": 2341,
+          "ip": 8,
           "q": false
         },
         {
@@ -581,7 +591,7 @@
           "q": false
         }
       ],
-      "fieldAsOf": "2026-12-06"
+      "fieldAsOf": "2026-12-13"
     },
     {
       "id": "c-producercup",
@@ -657,6 +667,23 @@
   ],
   "reports": [
     {
+      "id": "r-life-1213",
+      "title": "YTD Life Results",
+      "date": "2026-12-13",
+      "category": "Life",
+      "file": "files/ytd-life-results-2026-12-13.pdf",
+      "note": "Jamaica tracking \u2014 20 I&P and $45,000 APE. District at 349 I&P / $339,315",
+      "table": "files/ytd-life-results-2026-12-13.json"
+    },
+    {
+      "id": "r-qst-1204",
+      "title": "2026 Quote & Sales Tracker",
+      "date": "2026-12-04",
+      "category": "Trackers",
+      "file": "files/quote-sales-tracker-2026-12-04.pdf",
+      "note": "Thru Dec 4 \u2014 quotes per day, YTD quotes, NBNH and business mix by agent"
+    },
+    {
       "id": "r-prod-1204",
       "title": "2026 Producer Report",
       "date": "2026-12-04",
@@ -672,15 +699,6 @@
       "category": "Trackers",
       "file": "files/quote-sales-tracker-2026-11-27.pdf",
       "note": "Thru Nov 27 \u2014 quotes per day, YTD quotes, NBNH and business mix by agent"
-    },
-    {
-      "id": "r-life-1206",
-      "title": "YTD Life Results",
-      "date": "2026-12-06",
-      "category": "Life",
-      "file": "files/ytd-life-results-2026-12-06.pdf",
-      "note": "Jamaica tracking \u2014 20 I&P and $45,000 APE. District at 341 I&P / $329,180",
-      "table": "files/ytd-life-results-2026-12-06.json"
     },
     {
       "id": "r-life-1129",
@@ -875,7 +893,7 @@
       "file": "files/folio-close-calendar-2026.pdf"
     }
   ],
-  "rev": "rc1e2cebaaa8e13b1b618hub",
+  "rev": "rb3abe91eddbc2534dfb4hub",
   "analytics": {
     "cfBeacon": "e3264f2304344753835e90c771eb339a"
   },
