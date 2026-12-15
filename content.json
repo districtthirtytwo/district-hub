@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "banner": {
     "active": false,
     "text": "District 32 September competitions are on \u2014 follow the \u201cAll In\u201d for Life pot and the Team Alan v Team Conrey Steak or Burgers score in Competitions.",
@@ -7,6 +7,16 @@
     "until": "2026-09-30"
   },
   "news": [
+    {
+      "id": "n32",
+      "date": "2026-12-15",
+      "tag": "update",
+      "pinned": false,
+      "title": "Producer Report as of 12/11 is posted",
+      "body": "The 2026 Producer Report as of 12/11 is in Reports. Walt Beayrd (Tindell) leads both the Q4 quarter at $92,739 and producer POY year-to-date at $361,095.",
+      "link": "#reports",
+      "expires": "2026-12-29"
+    },
     {
       "id": "n31",
       "date": "2026-12-14",
@@ -667,6 +677,15 @@
   ],
   "reports": [
     {
+      "id": "r-prod-1211",
+      "title": "2026 Producer Report",
+      "date": "2026-12-11",
+      "category": "Production",
+      "file": "files/producer-report-2026-12-11.pdf",
+      "note": "As of 12/11/26 \u2014 PL NB premium by producer: Nov, Dec and Jan folios, Q1\u2013Q4 and POY year-to-date",
+      "table": "files/producer-report-2026-12-11.json"
+    },
+    {
       "id": "r-life-1213",
       "title": "YTD Life Results",
       "date": "2026-12-13",
@@ -682,15 +701,6 @@
       "category": "Trackers",
       "file": "files/quote-sales-tracker-2026-12-04.pdf",
       "note": "Thru Dec 4 \u2014 quotes per day, YTD quotes, NBNH and business mix by agent"
-    },
-    {
-      "id": "r-prod-1204",
-      "title": "2026 Producer Report",
-      "date": "2026-12-04",
-      "category": "Production",
-      "file": "files/producer-report-2026-12-04.pdf",
-      "note": "As of 12/4/26 \u2014 PL NB premium by producer: Nov, Dec and Jan folios, Q1\u2013Q4 and POY year-to-date",
-      "table": "files/producer-report-2026-12-04.json"
     },
     {
       "id": "r-qst-1127",
@@ -893,7 +903,7 @@
       "file": "files/folio-close-calendar-2026.pdf"
     }
   ],
-  "rev": "rb3abe91eddbc2534dfb4hub",
+  "rev": "r4e853a4e6cbc49e64a44hub",
   "analytics": {
     "cfBeacon": "e3264f2304344753835e90c771eb339a"
   },
