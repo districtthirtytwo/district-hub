@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "banner": {
     "active": false,
     "text": "District 32 September competitions are on \u2014 follow the \u201cAll In\u201d for Life pot and the Team Alan v Team Conrey Steak or Burgers score in Competitions.",
@@ -7,6 +7,16 @@
     "until": "2026-09-30"
   },
   "news": [
+    {
+      "id": "n34",
+      "date": "2026-12-22",
+      "tag": "update",
+      "pinned": false,
+      "title": "Quote & Sales Tracker and Producer Report are posted",
+      "body": "The 2026 Quote & Sales Tracker through December 11 and the 2026 Producer Report as of 12/17 are in Reports. Walt Beayrd (Tindell) leads both the Q4 quarter at $99,155 and producer POY year-to-date at $367,511.",
+      "link": "#reports",
+      "expires": "2027-01-05"
+    },
     {
       "id": "n33",
       "date": "2026-12-21",
@@ -1070,6 +1080,23 @@
   ],
   "reports": [
     {
+      "id": "r-prod-1217",
+      "title": "2026 Producer Report",
+      "date": "2026-12-17",
+      "category": "Production",
+      "file": "files/producer-report-2026-12-17.pdf",
+      "note": "As of 12/17/26 \u2014 PL NB premium by producer: Nov, Dec and Jan folios, Q1\u2013Q4 and POY year-to-date",
+      "table": "files/producer-report-2026-12-17.json"
+    },
+    {
+      "id": "r-qst-1211",
+      "title": "2026 Quote & Sales Tracker",
+      "date": "2026-12-11",
+      "category": "Trackers",
+      "file": "files/quote-sales-tracker-2026-12-11.pdf",
+      "note": "Thru Dec 11 \u2014 quotes per day, YTD quotes, NBNH and business mix by agent"
+    },
+    {
       "id": "r-life-1220",
       "title": "YTD Life Results",
       "date": "2026-12-20",
@@ -1077,23 +1104,6 @@
       "file": "files/ytd-life-results-2026-12-20.pdf",
       "note": "Jamaica tracking \u2014 20 I&P and $45,000 APE. District at 352 I&P / $336,200",
       "table": "files/ytd-life-results-2026-12-20.json"
-    },
-    {
-      "id": "r-prod-1211",
-      "title": "2026 Producer Report",
-      "date": "2026-12-11",
-      "category": "Production",
-      "file": "files/producer-report-2026-12-11.pdf",
-      "note": "As of 12/11/26 \u2014 PL NB premium by producer: Nov, Dec and Jan folios, Q1\u2013Q4 and POY year-to-date",
-      "table": "files/producer-report-2026-12-11.json"
-    },
-    {
-      "id": "r-qst-1204",
-      "title": "2026 Quote & Sales Tracker",
-      "date": "2026-12-04",
-      "category": "Trackers",
-      "file": "files/quote-sales-tracker-2026-12-04.pdf",
-      "note": "Thru Dec 4 \u2014 quotes per day, YTD quotes, NBNH and business mix by agent"
     },
     {
       "id": "r-qst-1127",
@@ -1296,7 +1306,7 @@
       "file": "files/folio-close-calendar-2026.pdf"
     }
   ],
-  "rev": "r873cbd1d788273b34a65hub",
+  "rev": "rb706b0996b956ea2e0dfhub",
   "analytics": {
     "cfBeacon": "e3264f2304344753835e90c771eb339a"
   },
